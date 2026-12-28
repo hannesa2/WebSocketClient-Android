@@ -40,9 +40,9 @@ dependencies {
     implementation "com.github.AppDevNext.Logcat:LogcatCoreLib:3.4"
     implementation 'androidx.appcompat:appcompat:1.8.0'
     implementation 'com.google.android.material:material:1.14.0'
-    implementation 'org.java-websocket:Java-WebSocket:1.6.0'
+    implementation 'org.java-websocket:Java-WebSocket:1.6.1'
     implementation 'androidx.core:core-ktx:1.20.0'
     implementation 'androidx.constraintlayout:constraintlayout:2.2.2'
-    implementation 'org.java-websocket:Java-WebSocket:1.6.0'
+    implementation 'org.java-websocket:Java-WebSocket:1.6.1'
     implementation 'androidx.core:core-ktx:1.20.0'
 }
